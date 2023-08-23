@@ -1,4 +1,4 @@
-Welcome to the Yellowmen_Project DB///
+# Welcome to the Yellowmen_Project DB///
 CREATE DATABASE IF NOT EXISTS YellowMen; 
 drop table Prendas;
 use YellowMen;
